@@ -1,0 +1,23 @@
+opp_id,lead_id,stage,amount,close_date,reason
+P00006,L0018,Negotiation,65000,2027-02-23,Future close date
+P00015,L0033,Proposal,48000,2027-02-16,Future close date
+P00017,L0036,Qualification,8000,2027-01-17,Future close date
+P00021,L0040,Negotiation,65000,2027-06-02,Future close date
+P00029,L0063,Qualification,30000,2027-01-18,Future close date
+P00035,L0081,Qualification,48000,2027-02-22,Future close date
+P00036,L0083,Qualification,15000,2027-02-02,Future close date
+P00041,L0098,Qualification,48000,2027-02-28,Future close date
+P00046,L0104,Qualification,90000,2026-12-29,Future close date
+P00054,L0122,Proposal,30000,2026-12-03,Future close date
+P00056,L0124,Qualification,15000,2027-10-01,Future close date
+P00063,L0142,Negotiation,30000,2027-09-02,Future close date
+P00065,L0147,Proposal,8000,2027-02-26,Future close date
+P00069,L0158,Proposal,15000,2026-12-20,Future close date
+P00073,L0172,Negotiation,30000,2027-10-03,Future close date
+P00081,L0197,Negotiation,90000,2027-12-01,Future close date
+P00089,L0217,Qualification,48000,2027-03-03,Future close date
+P00091,L0222,Qualification,48000,2026-12-24,Future close date
+P00092,L0223,Proposal,48000,2027-02-24,Future close date
+P00094,L0226,Negotiation,30000,2027-02-15,Future close date
+P00096,L0233,Negotiation,30000,2027-02-16,Future close date
+P00098,L0239,Negotiation,15000,2027-05-02,Future close date

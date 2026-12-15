@@ -1,0 +1,3 @@
+ticket_id,lead_id,status,severity,opened_date
+T001,L001,Open,High,2026-10-10
+T003,L003,Open,High,2026-01-12

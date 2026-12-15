@@ -1,0 +1,5 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,lead_score,activity_count,lifecycle_stage,assigned_team,priority,reason
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,40.0,Retail,US,Paid Search,Lost,2026-02-18,s.ali,13.0,3.0,Lost,Win-back,Low,Lead status is lost or disqualified
+L0210,Emma,Brown,emma.brown@north-works-87.example.com,+91 9834064874,North Works 87,250.0,Manufacturing,IN,Website,Disqualified,2026-05-27,s.ali,11.0,3.0,Lost,Win-back,Low,Lead status is lost or disqualified
+L0230,Kabir,Das,kabir.das@zen-systems-44.example.com,,Zen Systems 44,40.0,Software,United Kingdom,Trade Show,Disqualified,2026-07-30,a.rao,4.0,1.0,Lost,Win-back,Low,Lead status is lost or disqualified
+L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,,Bright Mobility 42,150.0,Retail,UAE,Webinar,lost,2026-07-29,a.rao,1.0,1.0,Lost,Win-back,Low,Lead status is lost or disqualified

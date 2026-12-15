@@ -1,0 +1,3 @@
+ticket_id,lead_id,status,severity,opened_date,reason
+T002,L002,Closed,Low,2026-12-10,Future opened date
+T001,L001,Open,High,2026-10-10,Duplicate ticket ID
